@@ -1,0 +1,24 @@
+1. Default (MaskCut runs with N=1)
+
+python inference_viz.py \
+  --img-path /path/to/image.jpg \
+  --out-dir /path/to/out_viz
+
+2. Run MaskCut with N=3
+
+python inference_viz.py \
+  --img-path /path/to/image.jpg \
+  --out-dir /path/to/out_viz \
+  --maskcut-iters 3
+
+3. Run on CPU
+
+python inference_viz.py \
+  --img-path /path/to/image.jpg \
+  --out-dir /path/to/out_viz \
+  --cpu
+-------------------------------------------------------------------------------------------------------------------------
+
+python inference_viz.py \
+  --img-path /home/parashar/Documents/CutLer_Final_Dataset/simulated_data/simulated_images/Demo.0423.jpg \
+  --out-dir /home/parashar/Thesis/CUTLER_FINAL/CutLER/maskcut/Unlabeled_maskcut_05122025/Result/inference_viz/Simulated_data

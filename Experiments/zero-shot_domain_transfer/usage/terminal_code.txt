@@ -1,0 +1,31 @@
+
+
+python demo.py \
+  --img-path "/path/to/IMG_160101_000250_0030_RGB.JPG" \
+  --gt-json "/path/to/gt_instances.json" \
+  --out-dir "/path/to/output" \
+  --vit-arch base \
+  --patch-size 8 \
+  --fixed_size 480 \
+  --tau 0.15 \
+  --N 1
+----------------------------------------------------------------------------------------------------------------------------
+python demo.py \
+  --img-path "/home/parashar/Documents/CutLer_Final_Dataset/simulated_data/simulated_data_images/Demo.0423.jpg" \
+  --gt-json "/home/parashar/Documents/CutLer_Final_Dataset/simulated_data/simulated_data_annotation/instances_subset.json" \
+  --out-dir "/home/parashar/Thesis/CUTLER_FINAL/CutLER/maskcut/Unlabeled_maskcut_05122025/Result/Simulated_Data" \
+  --vit-arch base \
+  --patch-size 8 \
+  --fixed_size 480 \
+  --tau 0.15 \
+  --N 1
+  ----------------------------------------------------------------------------------------------------------------------------------
+  python demo.py \
+  --img-path "/home/parashar/Documents/CutLer_Final_Dataset/simulated_data/simulated_images/Demo.0423.jpg" \
+  --gt-json "/home/parashar/Documents/CutLer_Final_Dataset/simulated_data/simulated_annotation/instances_subset.json" \
+  --out-dir "/home/parashar/Thesis/CUTLER_FINAL/CutLER/maskcut/Unlabeled_maskcut_05122025/Result/just_checking" \
+  --vit-arch base \
+  --patch-size 8 \
+  --fixed_size 480 \
+  --tau 0.15 \
+  --N 1
